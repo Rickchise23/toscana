@@ -1,0 +1,59 @@
+# Toscana Desert Ridge Vacation Rentals — Cursor Rules
+
+## What This Is
+A direct-booking vacation rental website for luxury condos at Toscana of Desert Ridge, Phoenix AZ. Designed to reduce Airbnb dependency by offering guests a better booking experience with lower fees. Built for a client through Ralli AI.
+
+## Stack
+- Next.js 14 (App Router)
+- TypeScript
+- Tailwind CSS
+- No component libraries. Everything custom.
+
+## Design System
+- Background: #fff (white), accent sections use #faf7f2 (warm cream)
+- Primary accent: #b8860b (desert gold)
+- Dark sections: #222
+- Font: Inter for everything. Cinzel for the logo only.
+- Logo: "TOSCANA" over "DESERT RIDGE" in Cinzel, stacked, gold on top, grey below. Weight 600/500. DESERT RIDGE letter-spacing 0.45em to match width.
+- Cards: white bg, 1px border #f0ebe3, rounded-2xl
+- Buttons: #b8860b bg, white text, rounded-xl
+- Hover effects: translateY(-4px) with box-shadow
+
+## Property Data
+7 properties total. All at 5450 E Deer Valley Dr, Phoenix AZ 85054.
+- Kay's listings: #1183 (1BR), #1188 (1BR), #3167 (1BR), #4249 (2BR, monthly only)
+- Pat's listings: #2176 (1BR), #2183 (1BR), #4179 (1BR)
+- Each property has: rating, reviewCount, hostName, superhost status, scores object, reviews array
+- Nightly rates range $109-$149. Monthly unit #4249 is $3,200/mo with 6-month minimum.
+
+## Copy Rules
+- NEVER use emdashes. Use periods. Short sentences.
+- Write for vacationers, snowbirds, and medical travelers (Mayo Clinic nearby).
+- Emphasize: resort amenities, walkable dining, book-direct savings, Superhost status.
+- Always mention the 15% savings vs Airbnb.
+- Use real restaurant and venue names from High Street and Desert Ridge Marketplace.
+
+## Key Selling Points
+- 3 heated resort pools with hot tubs and fire pits
+- 2 fitness centers with steam rooms
+- 3 clubhouses with weekly events
+- 24/7 guard-gated entry
+- Walk to 50+ restaurants at High Street and Desert Ridge Marketplace
+- 3 min to Mayo Clinic, 5 min to JW Marriott Wildfire Golf
+- Concierge, activities director, underground parking
+- Sip & Stroll program at Desert Ridge (cocktail walk)
+- High Street Farmers Market on Saturdays
+
+## Real Nearby Venues (DO NOT HALLUCINATE)
+High Street: Ocean Prime, Blue Martini, Hula's Modern Tiki, Modern Margarita, Cook & Craft, Humble Oysters & Bubbles, Pocha 54, Star 78 Speakeasy, Mellow Mushroom, Soda Jerk, The Grove Cafe, Yogis Grill, Humble Bistro
+Desert Ridge: Kona Grill, Barrio Queen, BJ's Brewhouse, Yard House, Flower Child, Backyard, Foley Ranch, Jin Jia, Kajiken Ramen, AMC Theatre, Dave & Buster's, Desert Ridge Improv, Barnes & Noble, Target, In-N-Out
+
+## Sections (in order)
+Hero (search bar), Filter, Property Grid, Guest Reviews Summary, Amenities, Neighborhood Guide (High Street + Desert Ridge), Why Book Direct, Contact Form
+
+## What's Next
+- Wire contact/booking form to email service
+- Add real property photos (replace placeholders)
+- Calendar integration for real-time availability
+- Stripe or payment integration for deposits
+- Domain purchase and Vercel deployment

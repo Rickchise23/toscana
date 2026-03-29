@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e8d5c4"/><stop offset="100%" stop-color="#d4c4b0"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <text x="400" y="285" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#b8860b" font-weight="600">Toscana Desert Ridge</text>
+  <text x="400" y="318" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#666">Photo placeholder · Unit 1188</text>
+</svg>
