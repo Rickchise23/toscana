@@ -20,7 +20,7 @@ export const properties: Property[] = [
     amenities: ["WiFi", "Kitchen", "Washer/Dryer", "AC", "Parking", "Pool", "Hot Tub", "Gym", "Patio"],
     highlights: ["Walk to restaurants", "Resort pools", "Guard gated"],
     airbnb: "https://www.airbnb.com/rooms/38926317",
-    images: ["/img/1183-1.svg", "/img/1183-2.svg", "/img/1183-3.svg"],
+    images: Array.from({ length: 34 }, (_, i) => `/photos/1183/${i + 1}.jpg`),
     rating: 4.87,
     reviewCount: 23,
     hostName: "Kay",
